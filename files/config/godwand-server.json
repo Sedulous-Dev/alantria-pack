@@ -1,0 +1,22 @@
+{
+  "cooldownDefaultsVersion": 4,
+  "terrainDamage": false,
+  "pvp": true,
+  "spellTargets": "no_pets",
+  "supernovaInstantKillHealthThreshold": 0,
+  "supernovaDamageMultiplier": 1,
+  "atomicDamage": 900,
+  "worldSlashDamage": 400,
+  "fugaDamage": 500,
+  "swordFinisherDamage": 250,
+  "redDamage": 200,
+  "purpleDamage": 500,
+  "iceDomainRadiusBlocks": 64,
+  "iceDomainTicks": 400,
+  "iceFreezeTicks": 80,
+  "iceTimeScale": 1.0,
+  "iceNearFreezeBlocks": 0,
+  "iceWeakTicks": 100,
+  "blockDominionWingMaxTicks": 1200,
+  "blockDominionAllowUnbreakable": false
+}

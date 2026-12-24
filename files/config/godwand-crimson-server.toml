@@ -1,0 +1,17 @@
+# Crimson Shrine's own server settings (God Wand by hyisnoob), beside godwand-server.json: it breaks no blocks.
+# Our balance (compat/godwand) sets the damage; the rest is the mod's own default.
+radius = 100
+shrineCooldownTicks = 3600
+worldSlashCooldownTicks = 1500
+#Allowed Values: COSMETIC, LIGHT, NORMAL, DESTRUCTIVE, CATASTROPHIC
+terrainPreset = "COSMETIC"
+rendTerrain = false
+cleaveTerrain = false
+worldSlashTerrain = false
+domainTerrain = false
+terrainDrops = false
+blocksPerTick = 0
+worldSlashBurst = 0
+shrineBurst = 0
+domainDepth = 0
+playerDamageScale = 0.45
