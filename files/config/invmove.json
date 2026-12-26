@@ -14,7 +14,7 @@
     "sneak_flying": "Pressed"
   },
   "background": {
-    "enable": true,
+    "enable": false,
     "hideOnPause": "Show",
     "unrecognizedScreenDefault": true
   },
