@@ -7,7 +7,7 @@ key_key.right:key.keyboard.d:
 key_key.jump:key.keyboard.space:
 key_key.sneak:key.keyboard.left.control:
 key_key.sprint:key.keyboard.left.shift:
-key_key.drop:key.keyboard.q:SHIFT
+key_key.drop:key.keyboard.end:
 key_key.inventory:key.keyboard.e:
 key_key.chat:key.keyboard.t:
 key_key.playerlist:key.keyboard.grave.accent:
@@ -32,7 +32,7 @@ key_key.hotbar.6:key.keyboard.6:
 key_key.hotbar.7:key.keyboard.7:
 key_key.hotbar.8:key.keyboard.8:
 key_key.hotbar.9:key.keyboard.9:
-key_key.puffish_skills.open:key.keyboard.k:SHIFT
+key_key.puffish_skills.open:key.keyboard.home:
 key_key.apoli.skill_tree:key.keyboard.menu:
 key_key.apoli.speech_to_action:key.keyboard.unknown:
 key_key.modernfix.config:key.keyboard.unknown:
@@ -220,7 +220,7 @@ key_key.journeymap.toggle_render_waypoints_map:key.keyboard.unknown:
 key_key.journeymap.fullscreen.south:key.keyboard.down:
 key_key.journeymap.zoom_in:key.keyboard.equal:
 key_key.journeymap.fullscreen.north:key.keyboard.up:
-key_key.journeymap.fullscreen_waypoints:key.keyboard.n:
+key_key.journeymap.fullscreen_waypoints:key.keyboard.0:
 key_key.journeymap.toggle_render_waypoints_world:key.keyboard.unknown:
 key_key.journeymap.fullscreen.east:key.keyboard.right:
 key_key.journeymap.zoom_out:key.keyboard.minus:
@@ -314,3 +314,4 @@ key_key.apoli.secondary_active:key.keyboard.unknown:
 key_key.origins.secondary_active:key.keyboard.h:
 key_key.godwand.skill_wheel:key.keyboard.v:
 key_key.godwand.config:key.keyboard.unknown:
+key_key.daoascendant.weapon_guard:key.keyboard.n:
